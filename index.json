@@ -2,18 +2,18 @@
   "templates": [
     {
       "id": "carta-de-amor",
-      "title": "carta-de-amor",
-      "category": "",
+      "title": "Carta Romántica",
+      "category": "Carta",
       "thumbnail": "carta-de-amor/_meta/thumbnail.jpg",
       "path": "carta-de-amor",
       "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/carta-de-amor/index.html",
       "aspectRatio": 1.0,
       "focusX": 0.5,
-      "focusY": 0.454,
+      "focusY": 0.475,
       "cards": [
         {
           "ratio": 0.504,
-          "focusX": 0.738,
+          "focusX": 0.5,
           "focusY": 0.5
         },
         {
@@ -24,10 +24,10 @@
         {
           "ratio": 1.0,
           "focusX": 0.5,
-          "focusY": 0.454
+          "focusY": 0.475
         }
       ],
-      "version": 1
+      "version": 2
     }
   ]
 }
