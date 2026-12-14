@@ -1,35 +1,6 @@
 {
   "templates": [
     {
-      "id": "carrusel-de-videos",
-      "title": "Carrusel de videos",
-      "category": "Regalos",
-      "thumbnail": "carrusel-de-videos/_meta/thumbnail.jpg",
-      "path": "carrusel-de-videos",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/carrusel-de-videos/index.html",
-      "aspectRatio": 0.504,
-      "focusX": 0.5,
-      "focusY": 0.5,
-      "cards": [
-        {
-          "ratio": 0.504,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.485
-        },
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 0.187
-        }
-      ],
-      "version": 1
-    },
-    {
       "id": "aniversario-dorado",
       "title": "Aniversario Dorado",
       "category": "Aniversario",
