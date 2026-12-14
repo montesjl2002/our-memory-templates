@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "contentFile": "content.js",
+  "fields": [
+    {
+      "key": "titulo",
+      "type": "text",
+      "group": "Título",
+      "label": "Título de la página",
+      "default": "Feliz Aniversario Mi Amor",
+      "maxLength": 60,
+      "pageTitle": true,
+      "hint": "Aparece en la pestaña y cuando compartes el link."
+    },
+    {
+      "key": "portada_titulo",
+      "type": "text",
+      "group": "Portada",
+      "label": "Título principal",
+      "default": "Feliz Aniversario Mi Amor",
+      "maxLength": 40,
+      "hint": "Se muestra grande y brillando."
+    },
+    {
+      "key": "portada_subtitulo",
+      "type": "text",
+      "group": "Portada",
+      "label": "Texto bajo el título",
+      "default": "Cada momento contigo es un regalo del destino",
+      "maxLength": 90
+    },
+    {
+      "key": "boton_texto",
+      "type": "text",
+      "group": "Portada",
+      "label": "Texto del botón",
+      "default": "Descubre tu Sorpresa",
+      "maxLength": 30,
+      "hint": "El botón que abre el mensaje sorpresa."
+    },
+    {
+      "key": "contador_titulo",
+      "type": "text",
+      "group": "Contador",
+      "label": "Título del contador",
+      "default": "Nuestro Tiempo Juntos",
+      "maxLength": 40
+    },
+    {
+      "key": "fecha_inicio",
+      "type": "text",
+      "group": "Contador",
+      "label": "Fecha de inicio",
+      "default": "2023-11-13",
+      "maxLength": 16,
+      "hint": "Formato AAAA-MM-DD (ej: 2023-11-13). Opcional la hora: 2023-11-13 18:30."
+    },
+    {
+      "key": "contador_ahora",
+      "type": "text",
+      "group": "Contador",
+      "label": "Texto sobre la fecha actual",
+      "default": "En este preciso instante:",
+      "maxLength": 50
+    },
+    {
+      "key": "firma_pie",
+      "type": "text",
+      "group": "Contador",
+      "label": "Frase final",
+      "default": "Con todo mi amor, hoy y siempre",
+      "maxLength": 60
+    },
+    {
+      "key": "mensaje_titulo",
+      "type": "text",
+      "group": "Mensaje sorpresa",
+      "label": "Título del mensaje",
+      "default": "Para Ti, Mi Amor",
+      "maxLength": 40
+    },
+    {
+      "key": "mensaje_p1",
+      "type": "textarea",
+      "group": "Mensaje sorpresa",
+      "label": "Párrafo 1",
+      "default": "Cada momento a tu lado es un regalo que atesoro con todo mi corazón. Hoy celebramos no solo nuestro aniversario, sino cada sonrisa, cada mirada, cada instante que hemos compartido juntos.",
+      "maxLength": 600
+    },
+    {
+      "key": "mensaje_p2",
+      "type": "textarea",
+      "group": "Mensaje sorpresa",
+      "label": "Párrafo 2",
+      "default": "",
+      "maxLength": 600,
+      "hint": "Si lo dejas vacío, ese párrafo no aparece."
+    },
+    {
+      "key": "mensaje_p3",
+      "type": "textarea",
+      "group": "Mensaje sorpresa",
+      "label": "Párrafo 3",
+      "default": "",
+      "maxLength": 600,
+      "hint": "Si lo dejas vacío, ese párrafo no aparece."
+    },
+    {
+      "key": "mensaje_firma",
+      "type": "text",
+      "group": "Mensaje sorpresa",
+      "label": "Firma",
+      "default": "Por siempre tuyo",
+      "maxLength": 40
+    },
+    {
+      "key": "simbolo",
+      "type": "text",
+      "group": "Estilo",
+      "label": "Símbolo que cae",
+      "default": "❤",
+      "maxLength": 4,
+      "hint": "El que cae por la pantalla (❤ ✦ ★ ✿ ♥…)."
+    },
+    {
+      "key": "color_fondo",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color de fondo",
+      "default": "#0A050F",
+      "cssVar": "--bg",
+      "options": [
+        "#0A050F",
+        "#050B14",
+        "#07120D",
+        "#140808",
+        "#120A1C",
+        "#0D0D0D"
+      ]
+    },
+    {
+      "key": "color_acento",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color de acento",
+      "default": "#E6C567",
+      "cssVar": "--accent",
+      "options": [
+        "#E6C567",
+        "#F2B5C4",
+        "#9FD3C7",
+        "#F4A261",
+        "#BFD0FF",
+        "#E8E8E8"
+      ],
+      "hint": "Títulos, números y detalles brillantes."
+    },
+    {
+      "key": "color_detalle",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color de botón y tarjetas",
+      "default": "#722F37",
+      "cssVar": "--detail",
+      "options": [
+        "#722F37",
+        "#2F4B72",
+        "#2F6B55",
+        "#5B2F72",
+        "#7A4A1F",
+        "#8A2B4A"
+      ]
+    }
+  ]
+}
