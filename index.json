@@ -1,1 +1,33 @@
-{"templates": []}
+{
+  "templates": [
+    {
+      "id": "carta-de-amor",
+      "title": "carta-de-amor",
+      "category": "",
+      "thumbnail": "carta-de-amor/_meta/thumbnail.jpg",
+      "path": "carta-de-amor",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/carta-de-amor/index.html",
+      "aspectRatio": 1.0,
+      "focusX": 0.5,
+      "focusY": 0.454,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.738,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.907
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.454
+        }
+      ],
+      "version": 1
+    }
+  ]
+}
