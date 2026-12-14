@@ -60,7 +60,7 @@
     },
     {
       "id": "saturno-plantilla",
-      "title": "Regalo",
+      "title": "Saturno",
       "category": "Regalos",
       "thumbnail": "saturno-plantilla/assets/captura/thumbnail.jpg",
       "path": "saturno-plantilla",
@@ -70,22 +70,12 @@
       "focusY": 1.0,
       "cards": [
         {
-          "ratio": 0.504,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.847
-        },
-        {
           "ratio": 1.0,
           "focusX": 0.5,
           "focusY": 1.0
         }
       ],
-      "version": 1
+      "version": 2
     }
   ]
 }
