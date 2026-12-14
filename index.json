@@ -57,35 +57,6 @@
         }
       ],
       "version": 1
-    },
-    {
-      "id": "aniversario-dorado",
-      "title": "aniversario-dorado",
-      "category": "",
-      "thumbnail": "aniversario-dorado/_meta/thumbnail.jpg",
-      "path": "aniversario-dorado",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/aniversario-dorado/index.html",
-      "aspectRatio": 0.504,
-      "focusX": 0.571,
-      "focusY": 0.5,
-      "cards": [
-        {
-          "ratio": 0.504,
-          "focusX": 0.571,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.153
-        },
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 0.408
-        }
-      ],
-      "version": 1
     }
   ]
 }
