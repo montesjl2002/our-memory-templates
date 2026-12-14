@@ -61,7 +61,7 @@
     {
       "id": "saturno",
       "title": "Saturno",
-      "category": "",
+      "category": "Regalo",
       "thumbnail": "saturno/assets/captura/thumbnail.jpg",
       "path": "saturno",
       "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/saturno/index.html",
@@ -77,7 +77,7 @@
         {
           "ratio": 0.75,
           "focusX": 0.5,
-          "focusY": 0.847
+          "focusY": 0.485
         },
         {
           "ratio": 1.0,
@@ -85,7 +85,7 @@
           "focusY": 1.0
         }
       ],
-      "version": 1
+      "version": 2
     }
   ]
 }
