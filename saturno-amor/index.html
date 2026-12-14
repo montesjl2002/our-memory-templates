@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxia de Amor con Saturno</title>
+    <meta property="og:title" content="Galaxia de Amor con Saturno">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <div class="cielo" id="cielo-estrellas">
+        <div class="luna"></div>
+    </div>
+
+    <div id="cargando">
+        <div class="contenido-cargando">
+            <h2 data-editable="true" data-key="carga_titulo" data-type="text">Preparando todo para ti, mi amor ❤️</h2>
+            <div class="cargador-reloj" id="cargador-reloj" style="--progreso: 0%;">
+                <div class="manecilla-reloj"></div>
+                <div class="centro-reloj"></div>
+            </div>
+            <div class="texto-progreso" id="texto-progreso">0%</div>
+        </div>
+    </div>
+
+    <div id="contenedor-escena"></div>
+
+    <div id="superposicion-ui">
+        <button id="alternar-audio">🔊</button>
+        <div id="indicador-toque"></div>
+        <div id="instrucciones" data-editable="true" data-key="instrucciones" data-type="text">Toca la pantalla, mi amor ❤️</div>
+    </div>
+
+    <div id="modal-imagen" class="modal">
+        <span class="boton-cerrar">×</span>
+        <div class="contenido-modal" id="imagen-modal"
+            style="background: linear-gradient(45deg, #ff69b4, #ff1493); padding: 50px; border-radius: 15px; text-align: center;">
+            <div style="font-size: 48px; margin-bottom: 20px;">❤️</div>
+            <div style="font-size: 24px; color: white;">Mi Amor Eterno</div>
+        </div>
+        <div class="mensaje-modal" id="mensaje-modal">Eres la luz que ilumina mi vida cada día</div>
+    </div>
+
+    <audio id="audio-fondo" loop preload="auto">
+        <source src="assets/saturno.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Datos de la plantilla (la app los reescribe al guardar) -->
+    <script src="content.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

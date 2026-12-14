@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "contentFile": "content.js",
+  "fields": [
+    {
+      "key": "titulo",
+      "type": "text",
+      "group": "Título",
+      "label": "Título de la página",
+      "default": "Galaxia de Amor con Saturno",
+      "maxLength": 60,
+      "pageTitle": true,
+      "hint": "Aparece en la pestaña y cuando compartes el link."
+    },
+    {
+      "key": "carga_titulo",
+      "type": "text",
+      "group": "Pantalla de carga",
+      "label": "Mensaje mientras carga",
+      "default": "Preparando todo para ti, mi amor ❤️",
+      "maxLength": 60,
+      "hint": "Se ve unos segundos al abrir."
+    },
+    {
+      "key": "instrucciones",
+      "type": "text",
+      "group": "Textos",
+      "label": "Indicación inicial",
+      "default": "Toca la pantalla, mi amor ❤️",
+      "maxLength": 60,
+      "hint": "Aparece abajo hasta que se toca la pantalla."
+    },
+    {
+      "key": "texto_anillo",
+      "type": "text",
+      "group": "Textos",
+      "label": "Frase que gira alrededor de Saturno",
+      "default": "TE AMO CON TODO MI CORAZÓN Y ALMA PARA SIEMPRE MI AMOR ETERNO",
+      "maxLength": 80,
+      "hint": "Va en círculo alrededor del planeta. Con unas 60 letras se ve mejor."
+    },
+    {
+      "key": "mensajes_flotantes",
+      "type": "textarea",
+      "group": "Textos",
+      "label": "Frases flotantes",
+      "default": "TE AMO\nTE QUIERO\nMI REINA\nMI AMOR\nERES ÚNICA\nPARA SIEMPRE\nMI VIDA\nMI CORAZÓN\nMI ALMA\nMI LUZ\nMI RAZÓN\nMI FELICIDAD\nMI SUEÑO\nMI DESEO\nMI PASIÓN\nMI TESORO\nMI ÁNGEL\nMI SOL\nMI ESTRELLA\nMI DESTINO\nMI TODO\nMI VIDA ENTERA\nMI PRINCESA\nMI REINA HERMOSA\nMI COMPLEMENTO\nMI MUNDO\nMI PERSONA FAVORITA\nMI INSPIRACIÓN\nMI ALEGRÍA\nMI REFUGIO\nMI AMOR BONITO\nMI LOCURA LINDA\nMI ADICCIÓN\nMI ILUSIÓN\nMI COMPLICIDAD\nMI CIELO\nMI LATIDO\nMI POESÍA\nMI RESPIRACIÓN\nMI TODO EN UNO\nMI ABRAZO FAVORITO\nMI CARICIA PERFECTA\nMI VERDAD\nMI SUEÑO HECHO REALIDAD\nMI FINAL FELIZ\nMI MILAGRO\nMI PRESENTE Y FUTURO\nMI HOGAR\nMI ENAMORADA ETERNA\nMI CANCIÓN FAVORITA\nMI DESTINO PERFECTO\nMI VIDA CONTIGO\nMI HISTORIA DE AMOR\nMI LUGAR SEGURO\nMI TODO LO BONITO\nMI AMOR DE CINE\nMI RAZÓN DE SONREÍR\nMI VERSO MÁS BELLO\nMI AMOR ETERNO\nMI MUSA\nMI PASADO, PRESENTE Y FUTURO",
+      "maxLength": 3000,
+      "hint": "Una frase por línea. Flotan hasta 30 al azar alrededor de Saturno."
+    },
+    {
+      "key": "textos_toque",
+      "type": "textarea",
+      "group": "Textos",
+      "label": "Palabras al tocar",
+      "default": "TE AMO\nERES MÍA\nMI AMOR\nPARA SIEMPRE\nMI VIDA\nMI TODO\nMI CORAZÓN\nMI ALMA",
+      "maxLength": 400,
+      "hint": "Una por línea. Una sale al azar con cada toque."
+    },
+    {
+      "key": "toque_5",
+      "type": "text",
+      "group": "Textos",
+      "label": "Mensaje al 5.º toque",
+      "default": "¡Eres increíble! Cada toque es un latido de mi corazón ❤️",
+      "maxLength": 80
+    },
+    {
+      "key": "toque_10",
+      "type": "text",
+      "group": "Textos",
+      "label": "Mensaje al 10.º toque",
+      "default": "Eres el amor de mi vida 💖",
+      "maxLength": 80
+    },
+    {
+      "key": "toques_final",
+      "type": "textarea",
+      "group": "Textos",
+      "label": "Mensajes desde el 15.º toque",
+      "default": "Mi corazón late por ti\nEres mi sueño hecho realidad\nEres mi todo\nTe amo más cada día\nEres mi razón de ser",
+      "maxLength": 500,
+      "hint": "Uno por línea. Salen al azar después de 15 toques."
+    },
+    {
+      "key": "emoji",
+      "type": "text",
+      "group": "Estilo",
+      "label": "Emoji de la lluvia",
+      "default": "❤️",
+      "maxLength": 4,
+      "hint": "El que cae al tocar (❤️ 💖 🌹 ⭐…)."
+    },
+    {
+      "key": "color_fondo",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color de fondo",
+      "default": "#0A0E1A",
+      "cssVar": "--bg",
+      "options": [
+        "#0A0E1A",
+        "#050505",
+        "#14081F",
+        "#06151A",
+        "#1A0A0A",
+        "#0A1A10"
+      ]
+    },
+    {
+      "key": "color_acento",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color de acento",
+      "default": "#FF69B4",
+      "cssVar": "--accent",
+      "options": [
+        "#FF69B4",
+        "#FFB347",
+        "#7FDBFF",
+        "#B28DFF",
+        "#7CFFB2",
+        "#FF6B6B"
+      ],
+      "hint": "Frases, luz, corazones y detalles."
+    },
+    {
+      "key": "color_brillo",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color del brillo",
+      "default": "#FF1493",
+      "cssVar": "--glow",
+      "options": [
+        "#FF1493",
+        "#FF7A00",
+        "#0080FF",
+        "#7B2FFF",
+        "#00C46A",
+        "#E60000"
+      ],
+      "hint": "El resplandor detrás de los textos; mejor un tono más intenso que el acento."
+    },
+    {
+      "key": "color_anillos",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color de los anillos",
+      "default": "#FFCCFF",
+      "cssVar": "--rings",
+      "options": [
+        "#FFCCFF",
+        "#FFE9B3",
+        "#CCF2FF",
+        "#E0CCFF",
+        "#CCFFE0",
+        "#FFFFFF"
+      ],
+      "hint": "Anillos de Saturno y frase que gira."
+    }
+  ]
+}
