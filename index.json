@@ -1,33 +1,3 @@
 {
-  "templates": [
-    {
-      "id": "saturno-amor",
-      "title": "Galaxia",
-      "category": "Regalos",
-      "thumbnail": "saturno-amor/_meta/thumbnail.jpg",
-      "path": "saturno-amor",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/saturno-amor/index.html",
-      "aspectRatio": 1.0,
-      "focusX": 0.5,
-      "focusY": 1.0,
-      "cards": [
-        {
-          "ratio": 0.504,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.485
-        },
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 1.0
-        }
-      ],
-      "version": 1
-    }
-  ]
+  "templates": []
 }
