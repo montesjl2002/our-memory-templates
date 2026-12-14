@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "contentFile": "content.js",
+  "fields": [
+    {
+      "key": "titulo",
+      "type": "text",
+      "group": "Título",
+      "label": "Título de la página",
+      "default": "Feliz cumpleaños ❤️",
+      "maxLength": 60,
+      "pageTitle": true,
+      "hint": "Aparece en la pestaña y cuando compartes el link."
+    },
+    {
+      "key": "saludo",
+      "type": "text",
+      "group": "Mensaje",
+      "label": "Saludo principal",
+      "default": "Feliz cumpleaños, amor 🤍",
+      "maxLength": 60
+    },
+    {
+      "key": "pista",
+      "type": "text",
+      "group": "Mensaje",
+      "label": "Pista sobre la foto",
+      "default": "toca la foto ✨",
+      "maxLength": 40,
+      "hint": "Texto pequeño que invita a tocar la foto."
+    },
+    {
+      "key": "regalo",
+      "type": "text",
+      "group": "Mensaje",
+      "label": "Texto del regalito",
+      "default": "tienes un regalito",
+      "maxLength": 40
+    },
+    {
+      "key": "carta_titulo",
+      "type": "text",
+      "group": "Carta sorpresa",
+      "label": "Título de la carta",
+      "default": "Para ti ❤️",
+      "maxLength": 40
+    },
+    {
+      "key": "carta_p1",
+      "type": "textarea",
+      "group": "Carta sorpresa",
+      "label": "Primer párrafo",
+      "default": "Es momento de demostrar lo mucho que me gustas...",
+      "maxLength": 500
+    },
+    {
+      "key": "carta_p2",
+      "type": "textarea",
+      "group": "Carta sorpresa",
+      "label": "Segundo párrafo",
+      "default": "Hoy quiero que te la pases muy bien. Tal vez no a lo grande, pero quiero que sepas que cuentas conmigo, el que siempre está al pendiente de ti... aunque sea bien pesado a veces 😅",
+      "maxLength": 600,
+      "hint": "Si lo dejas vacío, la carta solo mostrará el primer párrafo."
+    },
+    {
+      "key": "carta_firma",
+      "type": "text",
+      "group": "Carta sorpresa",
+      "label": "Firma",
+      "default": "Con cariño, tu persona favorita 🤍",
+      "maxLength": 80
+    },
+    {
+      "key": "foto",
+      "type": "image",
+      "group": "Foto y globos",
+      "label": "Tu foto",
+      "default": "src/img/foto1.jpg",
+      "hint": "La foto que se toca para soltar los globos. Se ve mejor vertical."
+    },
+    {
+      "key": "globo",
+      "type": "image",
+      "group": "Foto y globos",
+      "label": "Imagen del globo",
+      "default": "src/img/globo.png",
+      "hint": "Un PNG con fondo transparente se ve mejor."
+    },
+    {
+      "key": "musica",
+      "type": "audio",
+      "group": "Música",
+      "label": "Canción de fondo",
+      "default": "src/audio/photograpy.mp3",
+      "optional": true,
+      "hint": "Suena al primer toque en la pantalla."
+    },
+    {
+      "key": "video1",
+      "type": "video",
+      "group": "Videos · columna izquierda",
+      "label": "Video 1",
+      "default": "src/videos/video1.mp4",
+      "optional": true,
+      "maxMB": 40,
+      "hint": "Si lo quitas, desaparece de la columna."
+    },
+    {
+      "key": "video8",
+      "type": "video",
+      "group": "Videos · columna izquierda",
+      "label": "Video 2",
+      "default": "src/videos/video8.mp4",
+      "optional": true,
+      "maxMB": 40
+    },
+    {
+      "key": "video3",
+      "type": "video",
+      "group": "Videos · columna izquierda",
+      "label": "Video 3",
+      "default": "src/videos/video3.mp4",
+      "optional": true,
+      "maxMB": 40
+    },
+    {
+      "key": "video4",
+      "type": "video",
+      "group": "Videos · columna izquierda",
+      "label": "Video 4",
+      "default": "src/videos/video4.mp4",
+      "optional": true,
+      "maxMB": 40
+    },
+    {
+      "key": "video5",
+      "type": "video",
+      "group": "Videos · columna izquierda",
+      "label": "Video 5",
+      "default": "src/videos/video5.mp4",
+      "optional": true,
+      "maxMB": 40
+    },
+    {
+      "key": "video6",
+      "type": "video",
+      "group": "Videos · columna izquierda",
+      "label": "Video 6",
+      "default": "src/videos/video6.mp4",
+      "optional": true,
+      "maxMB": 40
+    },
+    {
+      "key": "video7",
+      "type": "video",
+      "group": "Videos · columna derecha",
+      "label": "Video 1",
+      "default": "src/videos/video7.mp4",
+      "optional": true,
+      "maxMB": 40,
+      "hint": "Si lo quitas, desaparece de la columna."
+    },
+    {
+      "key": "video2",
+      "type": "video",
+      "group": "Videos · columna derecha",
+      "label": "Video 2",
+      "default": "src/videos/video2.mp4",
+      "optional": true,
+      "maxMB": 40
+    },
+    {
+      "key": "video9",
+      "type": "video",
+      "group": "Videos · columna derecha",
+      "label": "Video 3",
+      "default": "src/videos/video9.mp4",
+      "optional": true,
+      "maxMB": 40
+    },
+    {
+      "key": "video10",
+      "type": "video",
+      "group": "Videos · columna derecha",
+      "label": "Video 4",
+      "default": "src/videos/video10.mp4",
+      "optional": true,
+      "maxMB": 40
+    },
+    {
+      "key": "video11",
+      "type": "video",
+      "group": "Videos · columna derecha",
+      "label": "Video 5",
+      "default": "src/videos/video11.mp4",
+      "optional": true,
+      "maxMB": 40
+    },
+    {
+      "key": "video12",
+      "type": "video",
+      "group": "Videos · columna derecha",
+      "label": "Video 6",
+      "default": "src/videos/video12.mp4",
+      "optional": true,
+      "maxMB": 40
+    },
+    {
+      "key": "color_fondo",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color de fondo",
+      "default": "#E8C79B",
+      "cssVar": "--bg",
+      "options": [
+        "#E8C79B",
+        "#F2C9D0",
+        "#BFD8D2",
+        "#C7D0F2",
+        "#D9C6EE",
+        "#F6D58E"
+      ]
+    }
+  ]
+}
