@@ -57,25 +57,6 @@
         }
       ],
       "version": 1
-    },
-    {
-      "id": "saturno-plantilla",
-      "title": "Saturno",
-      "category": "Regalos",
-      "thumbnail": "saturno-plantilla/assets/captura/thumbnail.jpg",
-      "path": "saturno-plantilla",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/saturno-plantilla/index.html",
-      "aspectRatio": 1.0,
-      "focusX": 0.5,
-      "focusY": 1.0,
-      "cards": [
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 1.0
-        }
-      ],
-      "version": 2
     }
   ]
 }
