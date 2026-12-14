@@ -1,35 +1,6 @@
 {
   "templates": [
     {
-      "id": "feliz-cumpleanos",
-      "title": "Feliz Cumpleaños",
-      "category": "Cumpleaños",
-      "thumbnail": "feliz-cumpleanos/_meta/thumbnail.jpg",
-      "path": "feliz-cumpleanos",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/feliz-cumpleanos/index.html",
-      "aspectRatio": 0.75,
-      "focusX": 0.5,
-      "focusY": 0.485,
-      "cards": [
-        {
-          "ratio": 0.504,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.485
-        },
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 0.5
-        }
-      ],
-      "version": 1
-    },
-    {
       "id": "flores-amarillas",
       "title": "Flores Amarillas",
       "category": "Regalo",
