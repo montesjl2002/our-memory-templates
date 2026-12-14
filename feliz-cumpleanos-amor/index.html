@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <title data-om-text="pageTitle" data-om-label="Título de la pestaña">Lourdes❤️</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+  <!-- Fondo -->
+  <div class="background"></div>
+
+  <!-- Degradados -->
+  <div class="fade-top"></div>
+  <div class="fade-bottom"></div>
+
+  <!-- Contenedor principal -->
+  <main class="gallery">
+
+    <section class="film-column left-column" data-om-list="leftVideos" data-om-label="Videos columna izquierda">
+
+      <article class="film-card tall" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video1.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <article class="film-card medium" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video8.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <article class="film-card large" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video3.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <article class="film-card small" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video4.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <article class="film-card tall" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video5.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <article class="film-card medium" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video6.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <template data-om-new="video" data-om-label="Video"><article class="film-card medium" data-om-item><div class="film-strip left"></div><video data-om-video src="" muted loop playsinline preload="none"></video><div class="film-strip right"></div></article></template>
+
+    </section>
+
+
+    <section class="film-column right-column" data-om-list="rightVideos" data-om-label="Videos columna derecha">
+
+      <article class="film-card medium" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video7.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <article class="film-card tall" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video2.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <article class="film-card small" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video9.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <article class="film-card large" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video10.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <article class="film-card medium" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video11.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <article class="film-card tall" data-om-item>
+        <div class="film-strip left"></div>
+        <video data-om-video src="assets/video/video12.mp4" muted loop playsinline preload="none"></video>
+        <div class="film-strip right"></div>
+      </article>
+
+      <template data-om-new="video" data-om-label="Video"><article class="film-card medium" data-om-item><div class="film-strip left"></div><video data-om-video src="" muted loop playsinline preload="none"></video><div class="film-strip right"></div></article></template>
+
+    </section>
+
+  </main>
+
+  <!-- Sorpresa de cumpleaños, flota encima de los videos -->
+  <div class="birthday-overlay">
+
+    <p class="greeting"><span data-om-text="titlePrefix" data-om-label="Texto antes del nombre">Feliz cumpleaños,</span> <span data-om-text="name" data-om-label="Nombre destacado">mi niña</span> ♥️</p>
+
+    <div class="frame" id="birthdayFrame" role="button" tabindex="0" aria-label="Toca la foto para ver los globos">
+      <img class="photo" data-om-image src="assets/img/foto1.jpg" alt="Nosotros">
+
+      <div class="balloon balloon-left">
+        <img data-om-image src="assets/img/globo.png" alt="Globo 2" class="balloon-img">
+      </div>
+      <div class="balloon balloon-right">
+        <img data-om-image src="assets/img/globo.png" alt="Globo 2" class="balloon-img">
+      </div>
+      <div class="spark">🤎</div>
+    </div>
+
+    <p class="hint" id="birthdayHint" data-om-text="notification" data-om-label="Aviso inicial">toca la foto ✨</p>
+
+    <div class="gift" id="giftBox" role="button" tabindex="0" aria-label="Abrir tu regalito">
+      <span class="gift-emoji">🎁</span>
+      <span class="gift-label" data-om-text="subtitle" data-om-label="Texto del regalo">tienes un regalito</span>
+    </div>
+
+  </div>
+
+  <!-- Cartita sorpresa -->
+  <div class="letter-modal" id="letterModal" aria-hidden="true">
+    <div class="letter-backdrop" id="letterBackdrop"></div>
+    <div class="letter-card">
+      <button class="letter-close" id="letterClose" aria-label="Cerrar carta">✕</button>
+      <p class="letter-heading" data-om-text="letterTitle" data-om-label="Título de la carta">Para ti ❤️</p>
+      <div class="letter-body" data-om-list="letterBody" data-om-label="Cuerpo de la carta">
+        <p data-om-item>Hoy es un día especial, y quiero aprovecharlo para demostrarte, aunque sea un poquito, lo mucho que significas para mí.</p>
+        <p data-om-item>Deseo de corazón que tengas un cumpleaños muy bonito, lleno de momentos que te hagan sonreír. Tal vez no pueda hacer que sea el mejor de todos, pero sí quiero que sepas que cuentas conmigo, con alguien que siempre está al pendiente de ti... aunque a veces sea un poquito intenso 😅.</p>
+        <p data-om-item>Y si hoy me preguntas qué es lo que más deseo, sería seguir compartiendo momentos contigo, porque cada día descubro una razón más por la que me gustas. Feliz cumpleaños. 🎉🎂💙</p>
+        <template data-om-new="paragraph" data-om-label="Párrafo"><p data-om-item>Escribe aquí tu párrafo</p></template>
+      </div>
+      <p class="letter-signature" data-om-text="letterSignature" data-om-label="Firma" data-om-multiline>Con cariño, tu persona favorita 🤍</p>
+    </div>
+  </div>
+
+  <!-- Música de fondo -->
+  <audio id="bgMusic" src="assets/audio/photograpy.mp3" loop preload="auto"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Silenciar o activar música">🔊</button>
+
+  <script src="./js/script.js"></script>
+
+</body>
+
+</html>
