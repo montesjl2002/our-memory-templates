@@ -57,6 +57,35 @@
         }
       ],
       "version": 2
+    },
+    {
+      "id": "carta-sobre-corazones",
+      "title": "Carta Romántica",
+      "category": "Cartas",
+      "thumbnail": "carta-sobre-corazones/assets/captura/thumbnail.jpg",
+      "path": "carta-sobre-corazones",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/carta-sobre-corazones/index.html",
+      "aspectRatio": 1.0,
+      "focusX": 0.5,
+      "focusY": 0.476,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.907
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.476
+        }
+      ],
+      "version": 1
     }
   ]
 }
