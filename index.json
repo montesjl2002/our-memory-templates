@@ -1,35 +1,6 @@
 {
   "templates": [
     {
-      "id": "aniversario-dorado",
-      "title": "Aniversario Dorado",
-      "category": "Aniversario",
-      "thumbnail": "aniversario-dorado/_meta/thumbnail.jpg",
-      "path": "aniversario-dorado",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/aniversario-dorado/index.html",
-      "aspectRatio": 0.75,
-      "focusX": 0.5,
-      "focusY": 0.515,
-      "cards": [
-        {
-          "ratio": 0.504,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.515
-        },
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 0.629
-        }
-      ],
-      "version": 2
-    },
-    {
       "id": "feliz-cumpleanos",
       "title": "Feliz Cumpleaños",
       "category": "Cumpleaños",
