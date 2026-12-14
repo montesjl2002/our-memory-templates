@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-om-text="pageTitle" data-om-label="Título de la pestaña">Sorpresa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+    <div class="hearts-container" id="hearts-container"></div>
+    <div class="floating-hearts" id="floating-hearts"></div>
+    <div class="notification" id="notification" data-om-text="notification" data-om-label="Aviso inicial">Pulsa el sobre</div>
+
+    <div class="container" id="main-container">
+        <div class="header">
+            <h1><span data-om-text="titlePrefix" data-om-label="Texto antes del nombre">Para Mi</span><span class="special-name floating" data-om-text="name" data-om-label="Nombre destacado"> Princesa </span></h1>
+            <p class="header-sub" data-om-text="subtitle" data-om-label="Subtítulo">Pulsa el sobre para leer completa la carta</p>
+        </div>
+
+        <div class="envelope-wrapper" id="envelope-wrapper">
+            <div class="envelope" id="envelope">
+                <div class="envelope-front">
+                    <div class="envelope-flap"></div>
+                    <i class="fas fa-heart" style="color: white; font-size: 3rem; animation: pulse 1.5s infinite;"></i>
+                </div>
+                <div class="envelope-back">
+                    <div class="letter">
+                        <div class="paper-texture"></div>
+                        <div class="letter-content">
+                            <h2 data-om-text="previewTitle" data-om-label="Título de la carta pequeña">Mi Niña Preciosa</h2>
+                            <div data-om-list="previewLines" data-om-label="Líneas de la carta pequeña">
+                                <p data-om-item>Eres la luz de mis días</p>
+                                <p data-om-item>y la razón de mi sonrisa.</p>
+                                <p data-om-item>Contigo todo es mejor.</p>
+                                <template data-om-new="paragraph" data-om-label="Línea"><p data-om-item>Escribe aquí</p></template>
+                            </div>
+                            <div class="signature" data-om-text="previewSignature" data-om-label="Firma de la carta pequeña">Me encantas</div>
+                        </div>
+                    </div>
+                    <i class="fas fa-heart"
+                        style="color: #ff4081; font-size: 2.5rem; animation: pulse 1.5s infinite; position: absolute; bottom: 10px; right: 10px;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="fullscreen-letter" id="fullscreen-letter">
+        <div class="close-btn" id="close-btn">×</div>
+        <div class="paper-texture"></div>
+        <div class="fullscreen-letter-content">
+            <h2 data-om-text="letterTitle" data-om-label="Título de la carta">MI PRINCESA</h2>
+
+            <div data-om-list="letterBody" data-om-label="Cuerpo de la carta">
+                <p data-om-item>Bueno… aquí estoy escribiéndote algo que quiero que guardes como un recuerdo bonito. No sé cómo empezar sin que me dé pena, pero quiero decirte todo lo que siento y lo que pienso de ti.</p>
+
+                <p data-om-item>Desde el principio lo nuestro fue una sorpresa. Imagínate: un videojuego, CODM, y ahí estabas tú. Yo era el callado, el que nomás jugaba, y de repente sueltas: “¿Quién se la está rifando?” 😅. Viste mi nombre, “Montes JL”, lo dijiste, y justo me matan. Desde ahí empezamos a hablar, me decías que fuera contigo para capturar el punto porque estábamos en punto caliente en el mapa de crash, y aunque parecía una tontería… desde ese momento empecé a sentir que había algo diferente. Nunca pensé que un simple emparejamiento me iba a llevar a conocerte, pero qué chido que pasó así.</p>
+
+                <p data-om-item>Estar contigo me hace sentir muy bien. A veces pareciera que somos comadres de tanta confianza que nos tenemos 😂. Me cuentas todo, y yo también te cuento cosas, reímos de lo más tonto, y la neta disfruto mucho cada rato contigo. Contigo no tengo que fingir nada: puedo ser yo, con todo y mis tonterías.</p>
+
+                <p data-om-item>Me encanta que, aunque no estemos juntos en persona, podemos pasar horas hablando. Todavía me acuerdo de aquella llamada larguísima, de más de 5 horas, que ni sentí. El tiempo contigo siempre se pasa volando, y eso no me pasa con nadie más. Hasta en esas cositas me doy cuenta de lo mucho que me importas.</p>
+
+                <p data-om-item>Lo que más me enamora de ti es tu forma de ser conmigo. Esa manera en que me hablas, en que bromeas, en que me das cariño sin que tengas que decirlo directamente. Y claro, también esas cosas que sueltas jugando, como cuando dijiste: “Tú necesitas una güerita como yo, tóxica, manipuladora y más cosillas”. La verdad es que me mató de risa, pero también ahí dije: sí, justo eso necesito, alguien como tú.</p>
+
+                <p data-om-item>Los momentos que compartimos son de lo mejor. Las risas, las llamadas, cuando jugamos juntos, o incluso cuando jugamos en contra y no podías matarme tan frecuente 😎. Esas cositas parecen pequeñas, pero para mí son recuerdos enormes, porque son con alguien que me importa demasiado.</p>
+
+                <p data-om-item>Te soy sincero: tú me has cambiado mucho. Ahora pienso en ti a cada rato, me dan ganas de mandarte mensajes de buenos días para que sepas que estoy ahí, aunque sea a distancia. Sé que puede parecer repetitivo, pero lo hago porque quiero que nunca dudes de que eres alguien especial para mí. Lo hago porque quiero que sientas que eres querida, valorada, y que siempre pienso en ti.</p>
+
+                <p data-om-item>Y sí… te confieso algo que una vez negué: he soñado contigo. He soñado con nosotros, con un futuro juntos, con la idea de que esto no sea solo una relación pasajera, sino algo que siga creciendo. Me gusta imaginarme contigo en mil momentos: desde cosas simples como seguir jugando juntos, hasta cosas más grandes como vivir experiencias a tu lado, reírnos de lo mismo, apoyarnos, y ser una pareja que se entiende sin necesidad de muchas palabras.</p>
+
+                <p data-om-item>No sé si esta carta sea perfecta, pero es sincera. Solo quiero que sepas que me encantas, que me haces sentir feliz, y que me alegra mucho que hayas llegado a mi vida de la forma más random posible.</p>
+
+                <p data-om-item>Gracias por estar, por reírte conmigo, y por hacerme sentir que tengo a alguien increíble a mi lado, sabes que me gustas y mucho, por eso hago todo con mucho cariño.</p>
+
+                <template data-om-new="paragraph" data-om-label="Párrafo"><p data-om-item>Escribe aquí tu párrafo</p></template>
+                <template data-om-new="image" data-om-label="Imagen"><figure data-om-item><img data-om-image src="assets/img/placeholder.svg" alt=""></figure></template>
+                <template data-om-new="video" data-om-label="Video"><figure data-om-item><video data-om-video controls playsinline preload="metadata" src=""></video></figure></template>
+            </div>
+
+            <div class="signature">
+                <p data-om-text="letterSignature" data-om-label="Firma" data-om-multiline>Con mucho cariño (y con todo el gamepass de mi corazón 😅),<br>Montes JL</p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
