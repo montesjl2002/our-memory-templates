@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "contentFile": "content.js",
+  "fields": [
+    {
+      "key": "titulo",
+      "type": "text",
+      "group": "Título",
+      "label": "Título de la página",
+      "default": "Feliz Cumpleaños",
+      "maxLength": 60,
+      "pageTitle": true,
+      "hint": "Aparece en la pestaña y cuando compartes el link."
+    },
+    {
+      "key": "portada_titulo",
+      "type": "text",
+      "group": "Portada",
+      "label": "Título principal",
+      "default": "Feliz Cumpleaños",
+      "maxLength": 40,
+      "hint": "Ej: «Feliz Cumpleaños Ana». Se muestra grande y brillando."
+    },
+    {
+      "key": "portada_subtitulo",
+      "type": "text",
+      "group": "Portada",
+      "label": "Texto bajo el título",
+      "default": "Cada día a tu lado es un regalo maravilloso",
+      "maxLength": 90
+    },
+    {
+      "key": "boton_texto",
+      "type": "text",
+      "group": "Portada",
+      "label": "Texto del botón",
+      "default": "Descubre tu Sorpresa",
+      "maxLength": 30,
+      "hint": "El botón que abre el mensaje sorpresa."
+    },
+    {
+      "key": "contador_titulo",
+      "type": "text",
+      "group": "Contador",
+      "label": "Título del contador",
+      "default": "Tu Tiempo en este Mundo",
+      "maxLength": 40
+    },
+    {
+      "key": "fecha_nacimiento",
+      "type": "text",
+      "group": "Contador",
+      "label": "Fecha de nacimiento",
+      "default": "2000-01-15",
+      "maxLength": 16,
+      "hint": "Formato AAAA-MM-DD (ej: 2000-01-15). Opcional la hora: 2000-01-15 08:30."
+    },
+    {
+      "key": "contador_ahora",
+      "type": "text",
+      "group": "Contador",
+      "label": "Texto sobre la fecha actual",
+      "default": "En este preciso instante:",
+      "maxLength": 50
+    },
+    {
+      "key": "firma_pie",
+      "type": "text",
+      "group": "Contador",
+      "label": "Frase final",
+      "default": "Con todo mi amor, en tu día especial",
+      "maxLength": 60
+    },
+    {
+      "key": "mensaje_titulo",
+      "type": "text",
+      "group": "Mensaje sorpresa",
+      "label": "Título del mensaje",
+      "default": "Para Ti, Amiga",
+      "maxLength": 40,
+      "hint": "Ej: «Para Ti, Lourdes»."
+    },
+    {
+      "key": "mensaje_p1",
+      "type": "textarea",
+      "group": "Mensaje sorpresa",
+      "label": "Párrafo 1",
+      "default": "Aunque nuestra amistad ha sido a través de una pantalla, quiero que sepas que tu presencia ha significado mucho para mí. A veces, las mejores personas llegan sin necesidad de estar cerca físicamente, y tú eres prueba de ello.",
+      "maxLength": 700
+    },
+    {
+      "key": "mensaje_p2",
+      "type": "textarea",
+      "group": "Mensaje sorpresa",
+      "label": "Párrafo 2",
+      "default": "Gracias por cada conversación, cada risa, y por estar ahí incluso a la distancia. Tu forma de ser, tan genuina, amable y siempre con esa chispa única, hace que uno se sienta cómodo y escuchado.",
+      "maxLength": 700,
+      "hint": "Si lo dejas vacío, ese párrafo no aparece."
+    },
+    {
+      "key": "mensaje_p3",
+      "type": "textarea",
+      "group": "Mensaje sorpresa",
+      "label": "Párrafo 3",
+      "default": "Hoy celebras un año más de vida y todo lo bueno que tienes para ofrecer al mundo.",
+      "maxLength": 700,
+      "hint": "Si lo dejas vacío, ese párrafo no aparece."
+    },
+    {
+      "key": "mensaje_p4",
+      "type": "textarea",
+      "group": "Mensaje sorpresa",
+      "label": "Párrafo 4",
+      "default": "No importa que no nos hayamos visto en persona, tu amistad ha sido real, constante y valiosa. ¡Feliz cumpleaños, amiga! Ojalá este día esté lleno de todo lo bonito que mereces.",
+      "maxLength": 700,
+      "hint": "Si lo dejas vacío, ese párrafo no aparece."
+    },
+    {
+      "key": "mensaje_p5",
+      "type": "textarea",
+      "group": "Mensaje sorpresa",
+      "label": "Párrafo 5",
+      "default": "",
+      "maxLength": 700,
+      "hint": "Si lo dejas vacío, ese párrafo no aparece."
+    },
+    {
+      "key": "mensaje_firma",
+      "type": "text",
+      "group": "Mensaje sorpresa",
+      "label": "Firma",
+      "default": "Con mucho cariño",
+      "maxLength": 40
+    },
+    {
+      "key": "simbolo",
+      "type": "text",
+      "group": "Estilo",
+      "label": "Símbolo que cae",
+      "default": "❤",
+      "maxLength": 4,
+      "hint": "Cae por la pantalla (❤ ✦ ★ ✿ ♥…)."
+    },
+    {
+      "key": "emoji_a",
+      "type": "text",
+      "group": "Estilo",
+      "label": "Emoji decorativo 1",
+      "default": "🎂",
+      "maxLength": 4,
+      "hint": "Flota por la pantalla (🎂 🎁 🌸 ⭐…)."
+    },
+    {
+      "key": "emoji_b",
+      "type": "text",
+      "group": "Estilo",
+      "label": "Emoji decorativo 2",
+      "default": "🎈",
+      "maxLength": 4
+    },
+    {
+      "key": "color_fondo",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color de fondo",
+      "default": "#160D21",
+      "cssVar": "--bg",
+      "options": [
+        "#160D21",
+        "#0B1220",
+        "#0D1A14",
+        "#210D12",
+        "#1A1A1A",
+        "#2A1630"
+      ]
+    },
+    {
+      "key": "color_acento",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color de acento",
+      "default": "#FF85A2",
+      "cssVar": "--accent",
+      "options": [
+        "#FF85A2",
+        "#FF9F6B",
+        "#7FD6C2",
+        "#8EC5FF",
+        "#C8A2FF",
+        "#FFD166"
+      ],
+      "hint": "Títulos y detalles principales."
+    },
+    {
+      "key": "color_secundario",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color secundario",
+      "default": "#F8C291",
+      "cssVar": "--accent2",
+      "options": [
+        "#F8C291",
+        "#FFE08A",
+        "#B8F2E6",
+        "#FFFFFF",
+        "#FFB5C8",
+        "#CDB4FF"
+      ],
+      "hint": "Subtítulo, números y brillos."
+    },
+    {
+      "key": "color_detalle",
+      "type": "color",
+      "group": "Estilo",
+      "label": "Color de botón y tarjetas",
+      "default": "#9C88FF",
+      "cssVar": "--detail",
+      "options": [
+        "#9C88FF",
+        "#E0567A",
+        "#3FA796",
+        "#4A90E2",
+        "#E08A3C",
+        "#7D5FFF"
+      ]
+    }
+  ]
+}
