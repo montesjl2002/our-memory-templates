@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-om-text="pageTitle" data-om-label="Título de la pestaña">Feliz Cumpleaños Lourdes</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="decoration-container" id="decoration-container"></div>
+
+    <div class="scroll-down" id="scrollDown">
+        <i class="fas fa-chevron-down"></i>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1 data-om-text="title" data-om-label="Título principal">Feliz Cumpleaños </h1>
+            <div class="subtitle" data-om-text="subtitle" data-om-label="Subtítulo">Cada día a tu lado es un regalo maravilloso</div>
+
+            <button class="btn-surprise" id="btnSurprise">
+                <i class="fas fa-birthday-cake"></i>
+                <span data-om-text="buttonText" data-om-label="Texto del botón">Descubre tu Sorpresa</span>
+            </button>
+        </header>
+
+        <section class="counter-section">
+            <h2 class="counter-title" data-om-text="counterTitle" data-om-label="Título del contador">Tu Tiempo en este Mundo</h2>
+            <div class="counter-container">
+                <div class="counter-item">
+                    <div class="counter-value" id="years">0</div>
+                    <div class="counter-label">Años</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-value" id="months">0</div>
+                    <div class="counter-label">Meses</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-value" id="days">0</div>
+                    <div class="counter-label">Días</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-value" id="hours">00</div>
+                    <div class="counter-label">Horas</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-value" id="minutes">00</div>
+                    <div class="counter-label">Minutos</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-value" id="seconds">00</div>
+                    <div class="counter-label">Segundos</div>
+                </div>
+            </div>
+
+            <div class="time-display">
+                <p data-om-text="nowLabel" data-om-label="Texto sobre la fecha y hora">En este preciso instante:</p>
+                <div class="current-time">
+                    <i class="fas fa-calendar-day"></i>
+                    <span id="current-date">06 de agosto de 2025</span>
+                    &nbsp;&nbsp;&nbsp;
+                    <i class="fas fa-clock"></i>
+                    <span id="current-time">00:00:00</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="signature" data-om-text="footerSignature" data-om-label="Frase final">Con todo mi amor, en tu día especial</div>
+    </div>
+
+    <div class="modal" id="surpriseModal">
+        <div class="modal-hearts" id="modalHearts"></div>
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div class="cake-icon">
+                <i class="fas fa-birthday-cake"></i>
+            </div>
+            <h2 class="modal-title" data-om-text="modalTitle" data-om-label="Título de la sorpresa">Para Ti, Lourdes</h2>
+            <div class="modal-message" data-om-list="modalBody" data-om-label="Mensaje de la sorpresa">
+                <p data-om-item>Aunque nuestra amistad ha sido a través de una pantalla, quiero que sepas que tu presencia ha significado mucho para mí. A veces, las mejores personas llegan sin necesidad de estar cerca físicamente, y tú eres prueba de ello.</p>
+
+                <p data-om-item>Gracias por cada conversación, cada risa, y por estar ahí incluso a la distancia. Tu forma de ser, tan genuina, amable y siempre con esa chispa única, hace que uno se sienta cómodo y escuchado.</p>
+
+                <p data-om-item>Hoy celebras un año mas de vida y todo lo bueno que tienes para ofrecer al mundo.</p>
+
+                <p data-om-item>No importa que no nos hayamos visto en persona, tu amistad ha sido real, constante y valiosa. ¡Feliz cumpleaños, Lourdes! Ojalá este día esté lleno de todo lo bonito que mereces.</p>
+
+                <template data-om-new="paragraph" data-om-label="Párrafo"><p data-om-item>Escribe aquí tu párrafo</p></template>
+                <template data-om-new="image" data-om-label="Imagen"><figure data-om-item><img data-om-image src="assets/img/placeholder.svg" alt=""></figure></template>
+                <template data-om-new="video" data-om-label="Video"><figure data-om-item><video data-om-video controls playsinline preload="metadata" src=""></video></figure></template>
+            </div>
+            <div class="signature" data-om-text="modalSignature" data-om-label="Firma de la sorpresa">Con mucho cariño, Montes JL</div>
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
+
