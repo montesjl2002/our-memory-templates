@@ -115,6 +115,35 @@
         }
       ],
       "version": 1
+    },
+    {
+      "id": "regalo-lourdes",
+      "title": "Aniversario Dorado",
+      "category": "Aniversario",
+      "thumbnail": "regalo-lourdes/assets/captura/thumbnail.jpg",
+      "path": "regalo-lourdes",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/regalo-lourdes/index.html",
+      "aspectRatio": 0.504,
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.515
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.629
+        }
+      ],
+      "version": 1
     }
   ]
 }
