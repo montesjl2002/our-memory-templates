@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-om-text="pageTitle" data-om-label="Título de la pestaña">Regalo de Navidad 🎄</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div class="fx" id="vig"></div><div class="fx" id="grain"></div>
+<section class="layer on" id="intro">
+<div class="countdown-label" id="countdownLabel">Una historia que espera por ti</div>
+<h1 data-om-text="title" data-om-label="Título principal">Regalo de Navidad</h1>
+<p data-om-text="subtitle" data-om-label="Texto de entrada">Hay regalos que se abren con las manos. Y otros que se descubren con el corazón. Este viaje comenzará cuando llegue el momento indicado.</p>
+<div class="countdown" id="countdown" aria-live="off">
+  <div class="countdown-unit"><span class="countdown-value" id="days">00</span><span class="countdown-caption">Días</span></div>
+  <div class="countdown-unit"><span class="countdown-value" id="hours">00</span><span class="countdown-caption">Horas</span></div>
+  <div class="countdown-unit"><span class="countdown-value" id="minutes">00</span><span class="countdown-caption">Minutos</span></div>
+  <div class="countdown-unit"><span class="countdown-value" id="seconds">00</span><span class="countdown-caption">Segundos</span></div>
+</div>
+<button id="start" disabled>DISPONIBLE PRONTO</button>
+</section>
+<section class="layer" id="card" aria-live="polite"><div class="paper"><h2 id="cTitle"></h2><p id="cText"></p><button id="close">Volver al bosque</button></div></section>
+<section class="layer" id="final"><div class="paper"><h2 data-om-text="letterTitle" data-om-label="Título de la carta">Para mi persona favorita</h2><div id="letter" data-om-list="letterBody" data-om-label="Cuerpo de la carta"><p data-om-item>Si pudiera guardar algo de este año, serían todos esos pequeños momentos que hicieron que mi mundo fuera un poquito más bonito.</p><p data-om-item>Aunque hoy haya kilómetros entre nosotros, miramos la misma luna, y cada día que pasa es uno menos para abrazarte.</p><p data-om-item>Gracias por formar parte de mi historia.</p><p data-om-item>Y si hay algo que deseo para esta Navidad, es que todavía nos queden muchísimas historias por vivir.</p><template data-om-new="paragraph" data-om-label="Párrafo"><p data-om-item>Escribe aquí</p></template></div><p data-om-text="letterSignature" data-om-label="Firma">Con amor ❤️</p><button id="closeFinal">Volver al bosque</button></div></section>
+<div id="hint"></div>
+<button id="sound">Silenciar</button>
+<button id="reread">Leer la carta</button>
+
+<script src="./js/three.min.js"></script>
+<script src="./js/script.js"></script>
+</body>
+</html>
