@@ -173,25 +173,6 @@
         }
       ],
       "version": 1
-    },
-    {
-      "id": "regalo-de-navidad-1",
-      "title": "Regalo de navidad",
-      "category": "Regalo",
-      "thumbnail": "regalo-de-navidad-1/assets/captura/thumbnail.jpg",
-      "path": "regalo-de-navidad-1",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/regalo-de-navidad-1/index.html",
-      "aspectRatio": 1.0,
-      "focusX": 0.5,
-      "focusY": 0.0,
-      "cards": [
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 0.0
-        }
-      ],
-      "version": 2
     }
   ]
 }
