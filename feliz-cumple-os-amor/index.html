@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <!-- Titulo reemplazable	-->
+    <title>Lourdes❤️</title>
+    <!-- Estilos reemplazables (mostrados para cambiar colores, estilos de letras, etc... eso es cambiable)	-->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Fondo -->
+    <div class="background"></div>
+
+    <!-- Degradados -->
+    <div class="fade-top"></div>
+    <div class="fade-bottom"></div>
+
+    <!-- Contenedor principal -->
+    <main class="gallery">
+      <!-- Videos reemplazables, se pueden agregar o quitar videos-->
+      <section class="film-column left-column">
+        <article class="film-card tall">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video1.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+
+        <article class="film-card medium">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video8.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+
+        <article class="film-card large">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video3.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+
+        <article class="film-card small">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video4.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+
+        <article class="film-card tall">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video5.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+
+        <article class="film-card medium">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video6.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+      </section>
+      <!-- Videos reemplazables, se pueden agregar o quitar videos-->
+      <!-- se cambian los videos al par, si en la columna hay 1 video en la otra columna igual, 2 - 2, 3-3, etc...-->
+      <section class="film-column right-column">
+        <article class="film-card medium">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video7.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+
+        <article class="film-card tall">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video2.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+
+        <article class="film-card small">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video9.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+
+        <article class="film-card large">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video10.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+
+        <article class="film-card medium">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video11.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+
+        <article class="film-card tall">
+          <div class="film-strip left"></div>
+          <video
+            data-src="src/videos/video12.mp4"
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+          <div class="film-strip right"></div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Sorpresa de cumpleaños, flota encima de los videos -->
+    <div class="birthday-overlay">
+      <!-- Titulo reemplazable	-->
+      <p class="greeting">Feliz cumpleaños, mi niña ♥️</p>
+
+      <div
+        class="frame"
+        id="birthdayFrame"
+        role="button"
+        tabindex="0"
+        aria-label="Toca la foto para ver los globos"
+      >
+        <!-- Imagen reemplazable	-->
+        <img class="photo" src="src/img/foto1.jpg" alt="Nosotros" />
+
+        <div class="balloon balloon-left">
+          <!-- Imagen reemplazable	-->
+          <img src="src/img/globo.png" alt="Globo 2" class="balloon-img" />
+        </div>
+        <div class="balloon balloon-right">
+          <!-- Imagen reemplazable	-->
+          <img src="src/img/globo.png" alt="Globo 2" class="balloon-img" />
+        </div>
+        <!-- Icono reemplazable -->
+        <div class="spark">🤎</div>
+      </div>
+
+      <!-- Texto reemplazable -->
+      <p class="hint" id="birthdayHint">Toca la foto ✨</p>
+
+      <div
+        class="gift"
+        id="giftBox"
+        role="button"
+        tabindex="0"
+        aria-label="Abrir tu regalito"
+      >
+        <span class="gift-emoji">🎁</span>
+        <!-- Texto reemplazable -->
+        <span class="gift-label">Tienes un regalito</span>
+      </div>
+    </div>
+
+    <!-- Cartita sorpresa -->
+    <div class="letter-modal" id="letterModal" aria-hidden="true">
+      <div class="letter-backdrop" id="letterBackdrop"></div>
+      <div class="letter-card">
+        <button class="letter-close" id="letterClose" aria-label="Cerrar carta">
+          ✕
+        </button>
+        <!-- Titulo reemplazable	-->
+        <p class="letter-heading">Para ti ❤️</p>
+        <div class="letter-body">
+          <!-- Parrafo reemplazable, tambien se le puede agregar o quitar parrafos	-->
+          <p>
+            Hoy es un día especial, y quiero aprovecharlo para demostrarte,
+            aunque sea un poquito, lo mucho que significas para mí.
+          </p>
+
+          <p>
+            Deseo de corazón que tengas un cumpleaños muy bonito, lleno de
+            momentos que te hagan sonreír. Tal vez no pueda hacer que sea el
+            mejor de todos, pero sí quiero que sepas que cuentas conmigo, con
+            alguien que siempre está al pendiente de ti... aunque a veces sea un
+            poquito intenso 😅.
+          </p>
+
+          <p>
+            Y si hoy me preguntas qué es lo que más deseo, sería seguir
+            compartiendo momentos contigo, porque cada día descubro una razón
+            más por la que me gustas. Feliz cumpleaños. 🎉🎂💙
+          </p>
+        </div>
+        <!-- Firma reemplazable	-->
+        <p class="letter-signature">Con cariño, tu persona favorita 🤍</p>
+      </div>
+    </div>
+
+    <!-- Música reemplazable -->
+    <audio
+      id="bgMusic"
+      src="src/audio/photograpy.mp3"
+      loop
+      preload="auto"
+    ></audio>
+    <button
+      class="music-toggle"
+      id="musicToggle"
+      aria-label="Silenciar o activar música"
+    >
+      🔊
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
