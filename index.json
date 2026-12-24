@@ -47,35 +47,6 @@
         }
       ],
       "version": 1
-    },
-    {
-      "id": "regalolourdes",
-      "title": "Regalo de aniversario",
-      "category": "Regalo",
-      "thumbnail": "regalolourdes/assets/captura/thumbnail.jpg",
-      "path": "regalolourdes",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/regalolourdes/index.html",
-      "aspectRatio": 0.504,
-      "focusX": 0.5,
-      "focusY": 0.5,
-      "cards": [
-        {
-          "ratio": 0.504,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 0.627
-        }
-      ],
-      "version": 1
     }
   ]
 }
