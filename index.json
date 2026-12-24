@@ -1,35 +1,6 @@
 {
   "templates": [
     {
-      "id": "feliz-cumpleanos-lou",
-      "title": "Feliz cumpleaños",
-      "category": "Regalo",
-      "thumbnail": "feliz-cumpleanos-lou/assets/captura/thumbnail.jpg",
-      "path": "feliz-cumpleanos-lou",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/feliz-cumpleanos-lou/index.html",
-      "aspectRatio": 0.504,
-      "focusX": 0.5,
-      "focusY": 0.5,
-      "cards": [
-        {
-          "ratio": 0.504,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.485
-        },
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 0.5
-        }
-      ],
-      "version": 1
-    },
-    {
       "id": "regalo-de-navidad",
       "title": "Regalo de navidad",
       "category": "",
