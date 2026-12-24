@@ -47,6 +47,35 @@
         }
       ],
       "version": 1
+    },
+    {
+      "id": "felizcumpla-oslou",
+      "title": "Feliz cumpleaños",
+      "category": "Cumpleaños",
+      "thumbnail": "felizcumpla-oslou/assets/captura/thumbnail.jpg",
+      "path": "felizcumpla-oslou",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/felizcumpla-oslou/index.html",
+      "aspectRatio": 0.504,
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.366
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.51
+        }
+      ],
+      "version": 1
     }
   ]
 }
