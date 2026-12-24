@@ -18,6 +18,35 @@
         }
       ],
       "version": 2
+    },
+    {
+      "id": "cartalourdes",
+      "title": "Carta Romántica",
+      "category": "Carta",
+      "thumbnail": "cartalourdes/assets/captura/thumbnail.jpg",
+      "path": "cartalourdes",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/cartalourdes/index.html",
+      "aspectRatio": 1.0,
+      "focusX": 0.5,
+      "focusY": 0.473,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.901
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.473
+        }
+      ],
+      "version": 1
     }
   ]
 }
