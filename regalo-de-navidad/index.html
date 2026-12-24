@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Una historia para ti</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="fx" id="vig"></div><div class="fx" id="grain"></div>
+<section class="layer on" id="intro">
+<div class="countdown-label" id="countdownLabel">Una historia que espera por ti</div>
+<h1>Pronto será el momento.</h1>
+<p>Hay regalos que se abren con las manos. Y otros que se descubren con el corazón. Este viaje comenzará cuando llegue el momento indicado.</p>
+<div class="countdown" id="countdown" aria-live="off">
+  <div class="countdown-unit"><span class="countdown-value" id="days">00</span><span class="countdown-caption">Días</span></div>
+  <div class="countdown-unit"><span class="countdown-value" id="hours">00</span><span class="countdown-caption">Horas</span></div>
+  <div class="countdown-unit"><span class="countdown-value" id="minutes">00</span><span class="countdown-caption">Minutos</span></div>
+  <div class="countdown-unit"><span class="countdown-value" id="seconds">00</span><span class="countdown-caption">Segundos</span></div>
+</div>
+<button id="start" disabled>DISPONIBLE PRONTO</button>
+</section>
+<section class="layer" id="card" aria-live="polite"><div class="paper"><h2 id="cTitle"></h2><p id="cText"></p><button id="close">Volver al bosque</button></div></section>
+<section class="layer" id="final"><div class="paper"><h2>To my favorite person.</h2><p id="letter"></p><p>With love. ❤️</p><button id="closeFinal">Volver al bosque</button></div></section>
+<div id="hint"></div>
+<button id="sound">Silenciar</button>
+<button id="reread">Leer la carta</button>
+
+<!-- Three.js r160 (MIT) incluido para funcionar sin conexión -->
+<script src="assets/js/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
