@@ -176,7 +176,7 @@
     },
     {
       "id": "regalo-de-navidad-1",
-      "title": "Regalo de navidad 1",
+      "title": "Regalo de navidad",
       "category": "Regalo",
       "thumbnail": "regalo-de-navidad-1/assets/captura/thumbnail.jpg",
       "path": "regalo-de-navidad-1",
@@ -186,22 +186,12 @@
       "focusY": 0.0,
       "cards": [
         {
-          "ratio": 0.504,
-          "focusX": 0.48,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
           "ratio": 1.0,
           "focusX": 0.5,
           "focusY": 0.0
         }
       ],
-      "version": 1
+      "version": 2
     }
   ]
 }
