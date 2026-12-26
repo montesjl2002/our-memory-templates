@@ -134,6 +134,35 @@
         }
       ],
       "version": 1
+    },
+    {
+      "id": "flores-amarillas",
+      "title": "Flores amarillas",
+      "category": "Flores",
+      "thumbnail": "flores-amarillas/assets/captura/thumbnail.jpg",
+      "path": "flores-amarillas",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/flores-amarillas/index.html",
+      "aspectRatio": 1.0,
+      "focusX": 0.5,
+      "focusY": 0.998,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 1.0
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.998
+        }
+      ],
+      "version": 1
     }
   ]
 }
