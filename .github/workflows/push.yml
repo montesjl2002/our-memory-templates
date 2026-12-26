@@ -1,0 +1,38 @@
+name: Avisar plantilla nueva
+on:
+  push:
+    branches: [main]
+    paths: [index.json]
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: pip install firebase-admin
+      - env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          import firebase_admin
+          from firebase_admin import credentials, messaging
+
+          def load(ref):
+              raw = subprocess.check_output(['git', 'show', ref + ':index.json'])
+              return json.loads(raw)['templates']
+
+          old = {t['id'] for t in load('HEAD~1')}
+          new = [t for t in load('HEAD') if t['id'] not in old]
+          if new:
+              key = json.loads(os.environ['FIREBASE_SA'])
+              firebase_admin.initialize_app(credentials.Certificate(key))
+          for t in new:
+              messaging.send(messaging.Message(
+                  topic='plantillas',
+                  notification=messaging.Notification(
+                      title='Nueva plantilla disponible',
+                      body=f"Prueba '{t['title']}' para sorprender.")))
+          PY
