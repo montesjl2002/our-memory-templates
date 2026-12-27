@@ -1,33 +1,3 @@
 {
-  "templates": [
-    {
-      "id": "parking",
-      "title": "Parking",
-      "category": "Videojuego",
-      "thumbnail": "parking/assets/captura/thumbnail.jpg",
-      "path": "parking",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/parking/index.html",
-      "aspectRatio": 1.0,
-      "focusX": 0.5,
-      "focusY": 0.002,
-      "cards": [
-        {
-          "ratio": 0.504,
-          "focusX": 0.5,
-          "focusY": 0.002
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.002
-        },
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 0.002
-        }
-      ],
-      "version": 2
-    }
-  ]
+  "templates": []
 }
