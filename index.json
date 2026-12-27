@@ -1,25 +1,6 @@
 {
   "templates": [
     {
-      "id": "feliz-cumple-os-amor",
-      "title": "Feliz cumpleños amor",
-      "category": "Cumpleaños",
-      "thumbnail": "feliz-cumple-os-amor/assets/captura/thumbnail.jpg",
-      "path": "feliz-cumple-os-amor",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/feliz-cumple-os-amor/index.html",
-      "aspectRatio": 0.504,
-      "focusX": 0.5,
-      "focusY": 0.5,
-      "cards": [
-        {
-          "ratio": 0.504,
-          "focusX": 0.5,
-          "focusY": 0.5
-        }
-      ],
-      "version": 2
-    },
-    {
       "id": "cartalourdes",
       "title": "Carta Romántica",
       "category": "Carta",
