@@ -1,0 +1,2 @@
+Pon aquí tus fotos: foto1.jpg, foto2.jpg, foto3.jpg y foto4.jpg
+Si usas otro nombre o formato, cambia la ruta "src" en script.js.

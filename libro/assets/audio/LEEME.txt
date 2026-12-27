@@ -1,0 +1,2 @@
+Pon aquí tu canción con el nombre musica.mp3
+Para quitar el sonido: en script.js cambia SONIDO a false.
