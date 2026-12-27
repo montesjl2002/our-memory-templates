@@ -192,35 +192,6 @@
         }
       ],
       "version": 1
-    },
-    {
-      "id": "nuestro-amor-plantilla",
-      "title": "Nuestro amor",
-      "category": "Regalo",
-      "thumbnail": "nuestro-amor-plantilla/assets/captura/thumbnail.jpg",
-      "path": "nuestro-amor-plantilla",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/nuestro-amor-plantilla/index.html",
-      "aspectRatio": 0.75,
-      "focusX": 0.5,
-      "focusY": 0.5,
-      "cards": [
-        {
-          "ratio": 0.504,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 0.49
-        }
-      ],
-      "version": 1
     }
   ]
 }
