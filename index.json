@@ -192,6 +192,35 @@
         }
       ],
       "version": 1
+    },
+    {
+      "id": "consola",
+      "title": "Consola",
+      "category": "Videojuego",
+      "thumbnail": "consola/assets/captura/thumbnail.jpg",
+      "path": "consola",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/consola/index.html",
+      "aspectRatio": 0.504,
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.533
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.51
+        }
+      ],
+      "version": 1
     }
   ]
 }
