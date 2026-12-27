@@ -1,3 +1,33 @@
 {
-  "templates": []
+  "templates": [
+    {
+      "id": "cumplea-os2",
+      "title": "Carrusel de videos",
+      "category": "Cumpleaños",
+      "thumbnail": "cumplea-os2/assets/captura/thumbnail.jpg",
+      "path": "cumplea-os2",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/cumplea-os2/index.html",
+      "aspectRatio": 0.504,
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.467
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.646
+        }
+      ],
+      "version": 1
+    }
+  ]
 }
