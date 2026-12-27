@@ -163,6 +163,35 @@
         }
       ],
       "version": 1
+    },
+    {
+      "id": "libro-1",
+      "title": "Libro de dedicatoria",
+      "category": "Regalo",
+      "thumbnail": "libro-1/assets/captura/thumbnail.jpg",
+      "path": "libro-1",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/libro-1/index.html",
+      "aspectRatio": 0.504,
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.433
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.08
+        }
+      ],
+      "version": 1
     }
   ]
 }
