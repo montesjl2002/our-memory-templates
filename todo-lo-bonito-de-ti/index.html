@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#180b17">
+<!-- Título de la pestaña reemplazable -->
+<title>Todo lo bonito que encuentro en ti — Lourdes</title>
+<!-- Colores y estilos: styles.css -->
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient"><i class="orb"></i><i class="orb"></i><i class="orb"></i></div>
+<header>
+  <!-- Encabezado reemplazable -->
+  <div class="eyebrow">Una historia hecha con cariño</div>
+  <div class="site-title">Para Lourdes</div>
+  <div class="subtitle">un libro de pequeños infinitos</div>
+</header>
+<main>
+  <section class="book-stage" aria-label="Libro 3D de una hoja">
+    <div class="book" id="book">
+      <div class="book-shadow"></div>
+      <div class="left-rest"></div>
+      <div class="book-back-cover"></div>
+      <div class="book-spine"></div>
+      <div class="book-pages-bottom"></div>
+      <div class="back-view">
+        <div class="bv-blank" ></div>
+        <article class="page cover bv-cover" id="backFront"></article>
+      </div>
+      <svg class="edge edge-l" viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><path class="paper"/><path class="stack"/><path class="board"/></svg>
+      <svg class="edge edge-r" viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><path class="paper"/><path class="stack"/><path class="board"/></svg>
+      <div class="page-stack">
+        <article class="page" id="underPage"></article>
+        <div class="flipper" id="flipper">
+          <article class="flip-face page cover" id="topPage"></article>
+          <div class="flip-face flip-back"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p class="hint" id="counter">Portada</p>
+  <!-- Mensaje final reemplazable -->
+  <p class="footer-note">Hecho para detener el tiempo un ratito y mirarte con calma.</p>
+</main>
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <h2>Un pequeño secreto</h2>
+    <p id="modalText"></p>
+    <button id="closeModal">Volver al libro</button>
+  </div>
+</div>
+
+<!-- ========== CONTENIDO DEL LIBRO ==========
+     Agregar una hoja: copia un <article>...</article> completo.
+     Quitar una hoja: borra su <article>...</article>.
+     La numeración y el grosor se ajustan solos. -->
+<div id="contenido" hidden>
+  <!-- Portada reemplazable -->
+  <article id="portada">
+    <p class="etiqueta">Una dedicatoria para ti</p>
+    <h1 class="titulo">Todo lo bonito que encuentro en ti</h1>
+    <p class="texto">Para Lourdes</p>
+    <p class="frase">Hay personas que hacen más bonito hasta un día cualquiera.</p>
+  </article>
+
+  <!-- Capítulo: se pueden agregar o quitar -->
+  <section data-capitulo="Con cariño">
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Con cariño">
+      <h2>Antes de comenzar</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Algunas historias no necesitan ser perfectas para ser especiales. Solo necesitan tener momentos que valga la pena guardar.</p>
+      <p class="script">Pasa la hoja cuando quieras.</p>
+    </article>
+  </section>
+
+  <!-- Capítulo: se pueden agregar o quitar -->
+  <section data-capitulo="Capítulo I">
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Capítulo I · Tu esencia">
+      <h2>La forma en que eres</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Me gusta que seas tú, con tus ocurrencias, tus ideas, tus días tranquilos y también esos días en los que el mundo parece ir demasiado rápido. No hace falta que intentes ser alguien distinta para resultar especial.</p>
+      <p class="script">Lo bonito está en lo auténtico.</p>
+    </article>
+
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Capítulo I · Tu esencia">
+      <h2>Tus pequeños detalles</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Me gusta descubrir esos gestos que quizá haces sin darte cuenta: la manera en que cuentas algo que te emociona, tus expresiones, tus cambios de tono y esa personalidad que hace que una conversación contigo nunca sea exactamente igual a otra.</p>
+      <p class="script">Son detalles pequeños, pero se quedan.</p>
+    </article>
+  </section>
+
+  <!-- Capítulo: se pueden agregar o quitar -->
+  <section data-capitulo="Capítulo II">
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Capítulo II · Tu sonrisa">
+      <h2>Ese instante</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Hay sonrisas que aparecen y se olvidan; la tuya tiene esa manera de quedarse un ratito en la memoria. Me gusta imaginar que puedo ser parte de alguno de esos momentos que te hacen sonreír de verdad.</p>
+      <p class="script">Ojalá la vida te dé muchos motivos.</p>
+    </article>
+
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Capítulo II · Tu mirada">
+      <h2>Lo que dicen tus ojos</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>A veces una mirada dice más que un mensaje largo. Me gusta cuando tus ojos acompañan lo que cuentas, cuando algo te ilusiona y cuando, sin decir demasiado, compartimos un instante bonito.</p>
+      <p class="script">Hay cosas que se entienden sin palabras.</p>
+    </article>
+  </section>
+
+  <!-- Capítulo: se pueden agregar o quitar -->
+  <section data-capitulo="Capítulo III">
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Capítulo III · Lo cotidiano">
+      <h2>Hasta un día normal</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Me gusta pensar que lo especial no siempre necesita planes enormes. A veces basta una charla, una broma inesperada, compartir una canción o preguntarnos cómo estuvo el día. Contigo, lo sencillo también puede convertirse en recuerdo.</p>
+      <p class="script">Lo cotidiano también merece un capítulo.</p>
+    </article>
+
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Capítulo III · Tus gustos">
+      <h2>Conocer tu mundo</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Me gusta conocer las cosas que te encantan, escuchar por qué te gustan y descubrir qué historias hay detrás de ellas. Quiero seguir aprendiendo de tu mundo, sin prisa y con curiosidad, como quien encuentra páginas nuevas en su libro favorito.</p>
+      <p class="script">Siempre hay algo nuevo por descubrir.</p>
+    </article>
+  </section>
+
+  <!-- Capítulo: se pueden agregar o quitar -->
+  <section data-capitulo="Capítulo IV">
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Capítulo IV · Nosotros">
+      <h2>Nuestros recuerdos</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Aquí guardaremos esos momentos que merecen quedarse: fotografías, salidas, bromas, conversaciones y pequeñas aventuras. No importa si fueron enormes o sencillas; si nos hicieron felices, tienen un lugar aquí.</p>
+      <p class="script">Cada recuerdo tiene su espacio.</p>
+    </article>
+  </section>
+
+  <!-- Capítulo: se pueden agregar o quitar -->
+  <section data-capitulo="Galería de recuerdos">
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Galería de recuerdos">
+      <h2>Pequeños instantes</h2>
+      <div class="photo-grid">
+        <!-- Imagen reemplazable -->
+        <figure class="photo"><img src="assets/img/foto1.jpg" alt="Nuestro recuerdo"><figcaption>Nuestro recuerdo</figcaption></figure>
+        <!-- Imagen reemplazable -->
+        <figure class="photo"><img src="assets/img/foto2.jpg" alt="Un día bonito"><figcaption>Un día bonito</figcaption></figure>
+        <!-- Imagen reemplazable -->
+        <figure class="photo"><img src="assets/img/foto3.jpg" alt="Una aventura"><figcaption>Una aventura</figcaption></figure>
+        <!-- Imagen reemplazable -->
+        <figure class="photo"><img src="assets/img/foto4.jpg" alt="Un instante favorito"><figcaption>Un instante favorito</figcaption></figure>
+      </div>
+      <p class="script">Toca una fotografía para verla más grande.</p>
+    </article>
+  </section>
+
+  <!-- Capítulo: se pueden agregar o quitar -->
+  <section data-capitulo="Capítulo V">
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Capítulo V · Cositas románticas">
+      <h2>Un abrazo pendiente</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Si pudiera pedir algo para este momento, sería darte un abrazo de esos que no tienen prisa. De los que dicen “aquí estoy”, de los que hacen que por un instante todo lo demás pueda esperar.</p>
+      <p class="script">Y después, muchos besitos.</p>
+    </article>
+
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Capítulo V · Cositas románticas">
+      <h2>Mis ganas de ti</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Tengo ganas de compartir contigo tardes bonitas, canciones que luego nos recuerden a algo, risas por cualquier tontería y esos besitos que parecen poquitos incluso cuando son muchos.</p>
+      <p class="script">Qué bonito sería coleccionar esos momentos.</p>
+    </article>
+  </section>
+
+  <!-- Capítulo: se pueden agregar o quitar -->
+  <section data-capitulo="Capítulo VI">
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Capítulo VI · Lo que deseo">
+      <h2>Que te vaya bonito</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Deseo que nunca te falten razones para sentirte orgullosa de ti, personas que te cuiden bonito y oportunidades para hacer lo que te hace feliz. Quiero verte crecer, cumplir tus sueños y celebrar cada paso que te acerque a ellos.</p>
+      <p class="script">Tu felicidad también importa.</p>
+    </article>
+
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Capítulo VI · Lo que deseo">
+      <h2>Seguir coincidiendo</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>No puedo prometer que todos los días serán de película. Sí puedo decirte que valoro los momentos que compartimos y que me gustaría seguir creando recuerdos, respetando nuestros tiempos y cuidando lo bonito que exista entre nosotros.</p>
+      <p class="script">Sin prisa. Con cariño. De verdad.</p>
+    </article>
+  </section>
+
+  <!-- Capítulo: se pueden agregar o quitar -->
+  <section data-capitulo="Último capítulo">
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Último capítulo · Una carta">
+      <h2>Para ti, Lourdes</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Gracias por ser parte de mis días y por dejarme conocer un poquito de tu mundo. Este libro no pretende describirte por completo —serían necesarias muchísimas páginas—, solo guardar algunas de las razones por las que me pareces alguien tan especial.</p>
+      <p class="script">Y todavía me quedan muchas cosas bonitas por descubrir.</p>
+    </article>
+  </section>
+
+  <!-- Capítulo: se pueden agregar o quitar -->
+  <section data-capitulo="Fin… o quizá comienzo">
+    <!-- Hoja reemplazable -->
+    <article data-etiqueta="Fin… o quizá comienzo">
+      <h2>Si pudiera elegir</h2>
+      <!-- Párrafo reemplazable, se pueden agregar o quitar -->
+      <p>Volvería a elegir esos momentos sencillos que terminan significando mucho: una conversación más, una risa inesperada, un abrazo largo y la oportunidad de decirte otra vez que me encanta encontrar cosas bonitas en ti.</p>
+      <p class="script">Con todo mi cariño, para ti.</p>
+      <p class="script">♡</p>
+    </article>
+  </section>
+
+  <!-- Contraportada reemplazable -->
+  <article id="contraportada">
+    <p class="etiqueta">Contraportada</p>
+    <h1 class="titulo">Hasta pronto, Lourdes</h1>
+    <p class="texto">Cerrado a la inversa</p>
+    <p class="frase">Gira el libro para volver a la pasta 1.</p>
+  </article>
+</div>
+
+<!-- Música reemplazable -->
+<audio id="bgMusic" src="assets/audio/musica.mp3" loop></audio>
+<button class="music-toggle" id="musicToggle" aria-label="Silenciar o activar música">🔊</button>
+
+<!-- Funcionamiento del libro -->
+<script src="script.js"></script>
+</body>
+</html>
