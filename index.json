@@ -202,6 +202,35 @@
         }
       ],
       "version": 1
+    },
+    {
+      "id": "el-bosque-de-los-regalos",
+      "title": "El bosque de los regalos",
+      "category": "Navidad",
+      "thumbnail": "el-bosque-de-los-regalos/assets/captura/thumbnail.jpg",
+      "path": "el-bosque-de-los-regalos",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/el-bosque-de-los-regalos/index.html",
+      "aspectRatio": 0.75,
+      "focusX": 0.5,
+      "focusY": 0.0,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.0
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.275
+        }
+      ],
+      "version": 1
     }
   ]
 }
