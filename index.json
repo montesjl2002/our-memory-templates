@@ -57,6 +57,35 @@
         }
       ],
       "version": 1
+    },
+    {
+      "id": "un-mundo-para-los-dos",
+      "title": "Un mundo para los dos",
+      "category": "Amor",
+      "thumbnail": "un-mundo-para-los-dos/assets/captura/thumbnail.jpg",
+      "path": "un-mundo-para-los-dos",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/un-mundo-para-los-dos/index.html",
+      "aspectRatio": 0.504,
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.533
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.51
+        }
+      ],
+      "version": 1
     }
   ]
 }
