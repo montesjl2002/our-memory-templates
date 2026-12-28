@@ -144,6 +144,35 @@
         }
       ],
       "version": 1
+    },
+    {
+      "id": "flores-amarillas-para-ti",
+      "title": "Flores amarillas para ti",
+      "category": "Flores",
+      "thumbnail": "flores-amarillas-para-ti/assets/captura/thumbnail.jpg",
+      "path": "flores-amarillas-para-ti",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/flores-amarillas-para-ti/index.html",
+      "aspectRatio": 1.0,
+      "focusX": 0.5,
+      "focusY": 0.998,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 1.0
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.998
+        }
+      ],
+      "version": 1
     }
   ]
 }
