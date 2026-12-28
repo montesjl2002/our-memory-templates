@@ -231,6 +231,35 @@
         }
       ],
       "version": 1
+    },
+    {
+      "id": "mi-amor-en-saturno",
+      "title": "Mi amor en saturno",
+      "category": "Amor",
+      "thumbnail": "mi-amor-en-saturno/assets/captura/thumbnail.jpg",
+      "path": "mi-amor-en-saturno",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/mi-amor-en-saturno/index.html",
+      "aspectRatio": 1.0,
+      "focusX": 0.5,
+      "focusY": 0.51,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.158,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.51
+        }
+      ],
+      "version": 1
     }
   ]
 }
