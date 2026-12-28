@@ -28,6 +28,35 @@
         }
       ],
       "version": 1
+    },
+    {
+      "id": "tu-tiempo-en-el-mundo",
+      "title": "Tu tiempo en el mundo",
+      "category": "Cumpleaños",
+      "thumbnail": "tu-tiempo-en-el-mundo/assets/captura/thumbnail.jpg",
+      "path": "tu-tiempo-en-el-mundo",
+      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/tu-tiempo-en-el-mundo/index.html",
+      "aspectRatio": 0.75,
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "cards": [
+        {
+          "ratio": 0.504,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 0.75,
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "ratio": 1.0,
+          "focusX": 0.5,
+          "focusY": 0.51
+        }
+      ],
+      "version": 1
     }
   ]
 }
