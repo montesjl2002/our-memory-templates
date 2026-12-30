@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- Título de la pestaña reemplazable -->
+<title>Para ti</title>
+<!-- Colores y estilos: styles.css -->
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="full" id="caida"><div>🙀</div><h2>Ups… la curiosidad mató al gato<br>y por eso se cayó la web.</h2><p>Habla con el creador para solucionar el problema.</p></div>
+
+<main id="juego"><div class="hud" id="hud"></div><div id="mapa"></div></main>
+
+<div class="full" id="cine"><h2 id="titulo"></h2><p id="frase"></p><div id="zona"></div><button class="ok" id="seguir">Siguiente nivel</button></div>
+
+<div class="full" id="inicio"><h1>Nuestra historia, nivel por nivel</h1><p>Seis momentos nuestros te esperan.</p><button class="ok" id="jugar">Jugar</button></div>
+
+<div class="full" id="final"><canvas id="fuegos"></canvas><h1 id="saludo"></h1><p id="sub"></p><div id="rueda"></div><p id="pronto"></p><button class="ok" id="volver" style="position:relative">Volver al mapa</button></div>
+
+<!-- ========== CONTENIDO DEL MAPA ==========
+     Cambia fotos, fechas, títulos y textos. Son 6 niveles. -->
+<div id="contenido" hidden>
+  <!-- Nivel 1 reemplazable -->
+  <article data-foto="assets/img/foto1.jpg">
+    <h2>Cómo nos conocimos</h2>
+    <p>Ese día comenzó algo que hoy guardo con muchísimo cariño.</p>
+  </article>
+  <!-- Nivel 2 reemplazable -->
+  <article data-foto="assets/img/foto2.jpg">
+    <h2>Cómo platicábamos y nos reíamos</h2>
+    <p>Entre mensajes y risas, las horas se nos iban volando.</p>
+  </article>
+  <!-- Nivel 3 reemplazable -->
+  <article data-foto="assets/img/foto3.jpg">
+    <h2>Nuestros pasatiempos juntos</h2>
+    <p>Lo que sea se vuelve divertido si es contigo.</p>
+  </article>
+  <!-- Nivel 4 reemplazable -->
+  <article data-foto="assets/img/foto4.jpg">
+    <h2>Nuestras aventuras</h2>
+    <p>Hasta los planes más sencillos se vuelven especiales.</p>
+  </article>
+  <!-- Nivel 5 reemplazable -->
+  <article data-foto="assets/img/foto5.jpg">
+    <h2>Los detalles que atesoro</h2>
+    <p>Las cosas pequeñas terminan significándolo todo.</p>
+  </article>
+  <!-- Nivel 6 reemplazable -->
+  <article data-foto="assets/img/foto6.jpg">
+    <h2>Lo que más amo de nosotros</h2>
+    <p>Que siempre queremos seguir coincidiendo.</p>
+  </article>
+  <!-- Mensaje final reemplazable -->
+  <p id="mensajeFinal">Por muchas más cosas juntos. Te amo.</p>
+</div>
+
+<!-- Música reemplazable -->
+<audio id="bgMusic" src="assets/audio/musica.mp3" loop></audio>
+<button id="musicToggle" aria-label="Silenciar o activar música">🔊</button>
+
+<!-- Funcionamiento del mapa -->
+<script src="script.js"></script>
+</body>
+</html>
