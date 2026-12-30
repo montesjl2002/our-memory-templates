@@ -268,7 +268,7 @@
       "thumbnail": "nuestro-mapa-2027/assets/captura/thumbnail.jpg",
       "path": "nuestro-mapa-2027",
       "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/nuestro-mapa-2027/index.html",
-      "aspectRatio": 0.504,
+      "aspectRatio": 1.0,
       "focusX": 0.5,
       "focusY": 0.5,
       "cards": [
@@ -285,10 +285,10 @@
         {
           "ratio": 1.0,
           "focusX": 0.5,
-          "focusY": 0.49
+          "focusY": 0.5
         }
       ],
-      "version": 1
+      "version": 2
     }
   ]
 }
