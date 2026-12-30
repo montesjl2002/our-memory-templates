@@ -260,35 +260,6 @@
         }
       ],
       "version": 1
-    },
-    {
-      "id": "nuestro-mapa-2027",
-      "title": "Nuestro mapa 2027",
-      "category": "Amor",
-      "thumbnail": "nuestro-mapa-2027/assets/captura/thumbnail.jpg",
-      "path": "nuestro-mapa-2027",
-      "indexUrl": "https://github.com/montesjl2002/our-memory-templates/blob/main/nuestro-mapa-2027/index.html",
-      "aspectRatio": 1.0,
-      "focusX": 0.5,
-      "focusY": 0.51,
-      "cards": [
-        {
-          "ratio": 0.504,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 0.75,
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "ratio": 1.0,
-          "focusX": 0.5,
-          "focusY": 0.51
-        }
-      ],
-      "version": 1
     }
   ]
 }
